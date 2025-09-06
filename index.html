@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>alenj0x1 - Portafolio</title>
+
+    <link rel="stylesheet" href="public/styles/reset.css" />
+    <link rel="stylesheet" href="public/styles/index.css" />
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <header id="header">
+      <nav class="header-nav">
+        <a href="#" id="header-name" class="github-profile-name">name</a>
+
+        <ul>
+          <li>
+            <a href="#about-me">Sobre mi</a>
+            <a href="#tech-skills">Habilidades tecnicas</a>
+            <a href="#soft-skills">Habilidades blandas</a>
+            <a href="#projects">Proyectos</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- aboute me-->
+      <section class="section" id="about-me">
+        <img
+          id="github-profile-picture"
+          src="https://freesvg.org/img/abstract-user-flat-4.png"
+          alt="Github profile picture"
+        />
+
+        <section id="about-me-description">
+          <div class="about-me-names">
+            <h2 id="about-me-name" class="github-profile-name">Alejandro M.</h2>
+            <span id="about-me-username">alenj0x1</span>
+          </div>
+
+          <p id="about-me-bio">bio</p>
+
+          <section id="aboute-me-actions">
+            <a href="https://github.com/alenj0x1" target="_blank">
+              <button class="btn btn-primary">Github</button>
+            </a>
+          </section>
+        </section>
+      </section>
+
+      <!-- tech skills -->
+      <section class="section" id="tech-skills">
+        <header class="section-header">
+          <h2>Habilidades tecnicas</h2>
+          <p>Cosas que he aprendido</p>
+        </header>
+
+        <div class="skills-container">
+          <article class="skill skill-netcore">
+            <img
+              class="skill-picture"
+              src="https://www.ibm.com/content/dam/adobe-cms/instana/media_logo/dotnetCore.png/_jcr_content/renditions/cq5dam.web.1280.1280.png"
+              alt="Logo de .NET Core"
+            />
+            <span>.NET Core</span>
+            <span class="skill-emoji">🍕</span>
+          </article>
+
+          <article class="skill skill-csharp">
+            <img
+              class="skill-picture"
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/C_Sharp_Logo_2023.svg/1200px-C_Sharp_Logo_2023.svg.png"
+              alt="Logo de C#"
+            />
+            <span>C#</span>
+
+            <span class="skill-emoji">🛹</span>
+          </article>
+        </div>
+      </section>
+
+      <!-- soft skills -->
+      <section class="section" id="soft-skills">
+        <header class="section-header">
+          <h2>Habilidades blandas</h2>
+          <p>Una descripcion</p>
+        </header>
+
+        <div class="skills-container">
+          <article class="skill soft-skill">
+            <img
+              class="skill-picture"
+              src="https://cdn-icons-png.flaticon.com/512/921/921360.png"
+              alt="Icono de trabajo en equipo"
+            />
+            <span>Trabajo en equipo</span>
+          </article>
+
+          <article class="skill soft-skill">
+            <img
+              class="skill-picture"
+              src="https://cdn-icons-png.flaticon.com/512/860/860472.png"
+              alt="Icono de liderazgo"
+            />
+            <span>Liderazgo</span>
+          </article>
+
+          <article class="skill soft-skill">
+            <img
+              class="skill-picture"
+              src="https://cdn-icons-png.flaticon.com/512/926/926335.png"
+              alt="Icono de autodidacta"
+            />
+            <span>Autodidacta</span>
+          </article>
+        </div>
+      </section>
+
+      <!-- projects -->
+      <section class="section" id="projects">
+        <header class="section-header">
+          <h2>Proyectos</h2>
+          <p>Cosas en las que estoy trabajando actualmente</p>
+        </header>
+
+        <div id="projects-container"></div>
+      </section>
+    </main>
+
+    <aside id="aside">
+      <nav>
+        <ul>
+          <li>
+            <a href="#" title="Comienzo">🙌</a>
+            <a href="#about-me" title="Sobre mi">🛹</a>
+            <a href="#tech-skills" title="Habilidades tecnicas">📚</a>
+            <a href="#soft-skills" title="Habilidades blandas">👨‍👩‍👧‍👦</a>
+            <a href="#projects" title="Proyectos">✨</a>
+          </li>
+        </ul>
+      </nav>
+    </aside>
+
+    <footer id="footer">
+      <span class="github-profile-name">profile-name</span>
+      <span class="email-address">email@email.com</span>
+    </footer>
+
+    <script src="/public/scripts/index.js"></script>
+  </body>
+</html>
