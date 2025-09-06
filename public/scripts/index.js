@@ -51,7 +51,9 @@ function getAllRepos() {
             </ul>
 
             <section class="project-actions">
-              <a href="" target="_blank">
+              <a href="https://github.com/alenj0x1/${
+                repo.name
+              }" target="_blank">
                 <button class="btn btn-primary">Ir al repositorio</button>
               </a>
             </section>
